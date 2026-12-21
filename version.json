@@ -1,10 +1,10 @@
 {
-  "versionCode": 129,
-  "versionName": "1.1.27",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.27/quran-app-v1.1.27.apk",
+  "versionCode": 130,
+  "versionName": "1.1.28",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.28/quran-app-v1.1.28.apk",
   "notes": [
-    "كل سطر في صفحة المصحف بيتعرض كوحدة واحدة من بيانات مصحف المدينة: مفيش كسر كلمات ومفيش مطّ.",
-    "التباعد بين الكلمات رجع طبيعي زي المطبوع.",
-    "مفيش صفحة محتواها بيطلع بره الإطار."
+    "حجم خط كل صفحة بيتحدد على أطول سطر فيها، فكل سطر بيدخل عرض الصفحة من غير كسر كلمات.",
+    "خط المصحف بقى خط عثماني مخصوص (Uthmanic Hafs) أوضح وأقرب للمطبوع.",
+    "الصفحات القصيرة الخط بيكبر فيها لحد ما تملأ الصفحة."
   ]
 }
