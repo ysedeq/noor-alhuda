@@ -1,5 +1,11 @@
 {
-  "versionCode": 101,
-  "versionName": "1.0.102",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.0.102/quran-app-v1.0.102.apk"
+  "versionCode": 102,
+  "versionName": "1.0.103",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.0.103/quran-app-v1.0.103.apk",
+  "notes": [
+    "ودجت الشاشة الرئيسية: الصلاة الجاية ووقتها والعدّاد، وتحتها ورد النهاردة بشريط تقدّم",
+    "الودجت بيتحدّث لوحده كل دقيقة، وبيدعم الوضع الليلي ومقاس 4×2",
+    "شريط التحديث بقى بيعرض «ما الجديد» قبل ما تدوس تحديث",
+    "قائمة التغييرات ظاهرة كمان في الإعدادات"
+  ]
 }
