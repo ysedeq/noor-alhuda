@@ -1,9 +1,7 @@
 {
-  "versionCode": 149,
-  "versionName": "1.1.47",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.47/quran-app-v1.1.47.apk",
-  "notes": [
-    "أيقونة التحديث في الشاشة الرئيسية بقت سهمين بيلفّوا في دايرة، بنفس شكل باقي الأيقونات.",
-    "الدوس عليها بيفتح نافذة التحديث برقم النسخة وزرار التحديث."
-  ]
+  "version": "1.1.48",
+  "versionCode": 150,
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.48/quran-app-v1.1.48.apk",
+  "notes": "صفحة المصحف كاملة بدون قص في آخر السطور",
+  "force": false
 }
