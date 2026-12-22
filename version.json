@@ -1,10 +1,9 @@
 {
-  "versionCode": 137,
-  "versionName": "1.1.35",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.35/quran-app-v1.1.35.apk",
+  "versionCode": 138,
+  "versionName": "1.1.36",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.36/quran-app-v1.1.36.apk",
   "notes": [
-    "أي سورة من الفهرس بتروح لصفحة المصحف الجديدة — مفيش شاشة قراءة قديمة.",
-    "اختيار شكل القراءة: مصحف (صفحة كاملة) أو آيات (كارت لكل آية).",
-    "خلفية صفحة المصحف: كريمي أو أبيض أو داكن، والاختيار محفوظ."
+    "إشعار وسائط للراديو: «راديو» واسم الإذاعة وسطر «بث مباشر» مع زر إيقاف.",
+    "الإشعار بيتحدّث مع كل تشغيل أو إيقاف."
   ]
 }
