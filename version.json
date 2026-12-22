@@ -1,10 +1,8 @@
 {
-  "versionCode": 144,
-  "versionName": "1.1.42",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.42/quran-app-v1.1.42.apk",
+  "versionCode": 145,
+  "versionName": "1.1.43",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.43/quran-app-v1.1.43.apk",
   "notes": [
-    "وضع الطفل بالليل بقى كحلي وذهبي بالكامل: قوائم السورة والآية زي باقي الكروت.",
-    "وقفة الترديد عدّاد حقيقي بالثواني، وتقدر تختار 3 أو 5 أو 8 ثواني.",
-    "الدوس على الآية بيعيدها من الأول من غير ما يغيّر عدّاد الترديد."
+    "سطر «إعداد: يوسف صديق» فوق الاسم جوه كارت الدعاء، بلون هادي وواضح في النهار والليل."
   ]
 }
