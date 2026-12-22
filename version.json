@@ -1,9 +1,9 @@
 {
-  "versionCode": 138,
-  "versionName": "1.1.36",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.36/quran-app-v1.1.36.apk",
+  "versionCode": 139,
+  "versionName": "1.1.37",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.37/quran-app-v1.1.37.apk",
   "notes": [
-    "إشعار وسائط للراديو: «راديو» واسم الإذاعة وسطر «بث مباشر» مع زر إيقاف.",
-    "الإشعار بيتحدّث مع كل تشغيل أو إيقاف."
+    "أيقونة الوضع الليلي (هلال) بقت في هيدر القائمة الرئيسية جنب زرار الإعدادات.",
+    "دوسة واحدة بتقلب بين الليلي والنهاري، والحالة محفوظة."
   ]
 }
