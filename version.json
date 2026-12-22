@@ -1,9 +1,9 @@
 {
-  "versionCode": 156,
-  "versionName": "1.1.54",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.54/quran-app-v1.1.54.apk",
+  "versionCode": 157,
+  "versionName": "1.1.55",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.55/quran-app-v1.1.55.apk",
   "notes": [
-    "الدخول على القرآن من الرئيسية بقى بيفتح شاشة الاختيار الأول: أقرأ بنفسي · أسمع · قراءة · دوّر بالموضوع.",
-    "تحت الزرار فيه لينك صغير «كمّل من صفحة كذا» بيدخل على آخر مكان وقفت عنده."
+    "زرار «القرآن» في قائمة ☰ بقى بيفتح شاشة الاختيار: أقرأ بنفسي · أسمع · قراءة · دوّر بالموضوع.",
+    "فهرس السور فضل زي ما هو في شريط التبويب تحت."
   ]
 }
