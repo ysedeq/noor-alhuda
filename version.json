@@ -1,10 +1,8 @@
 {
-  "versionCode": 133,
-  "versionName": "1.1.31",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.31/quran-app-v1.1.31.apk",
+  "versionCode": 134,
+  "versionName": "1.1.32",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.32/quran-app-v1.1.32.apk",
   "notes": [
-    "تجربة صوت الأذان بقت بنفس كود تشغيل السور حرفيًا: نفس عنصر الصوت ونفس تحميل الملف.",
-    "اتشال من مسار الزرار أي خدمة أو إشعار أو مشغّل منفصل.",
-    "لو الصوت مش راضي يشتغل، فيه سجل خطوات في الإعدادات ← الأذونات."
+    "«جرّب الأصوات» كان بيظهر مرتين في صفحة الأصوات — بقى مرة واحدة."
   ]
 }
