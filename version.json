@@ -1,8 +1,10 @@
 {
-  "versionCode": 134,
-  "versionName": "1.1.32",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.32/quran-app-v1.1.32.apk",
+  "versionCode": 135,
+  "versionName": "1.1.33",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.33/quran-app-v1.1.33.apk",
   "notes": [
-    "«جرّب الأصوات» كان بيظهر مرتين في صفحة الأصوات — بقى مرة واحدة."
+    "الصوت اللي بيشتغل بقى واضح: كارت ملوّن + مؤشر موجات + سطر «بيشتغل دلوقتي» وزرار إيقاف.",
+    "صوت مختلف لكل صلاة، وصوت افتراضي وزرار «الافتراضي» لكل صلاة.",
+    "شريط الوسائط بقى يقول اسم صوت الأذان بدل «الفاتحة»، ويرجع لبيانات السورة لما تشغّل سورة."
   ]
 }
