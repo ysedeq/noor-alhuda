@@ -1,11 +1,9 @@
 {
-  "versionCode": 147,
-  "versionName": "1.1.45",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.45/quran-app-v1.1.45.apk",
+  "versionCode": 148,
+  "versionName": "1.1.46",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.46/quran-app-v1.1.46.apk",
   "notes": [
-    "بحث عن السورة بالاسم، وبيتجاهل التشكيل والهمزات.",
-    "أزرار «الآية اللي قبلها» و«الآية اللي بعدها» تحت الآية.",
-    "قائمة السورة كلها، والدوس على أي آية يبدأ الترديد منها.",
-    "حدود أغمق شوية، وسطر «إعداد» في كارت الدعاء."
+    "التطبيق بقى اسمه «نور الإسلام» في كل مكان.",
+    "أيقونة جديدة: هلال ذهبي بنجمة على خلفية كحلي."
   ]
 }
