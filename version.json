@@ -1,9 +1,9 @@
 {
-  "versionCode": 148,
-  "versionName": "1.1.46",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.46/quran-app-v1.1.46.apk",
+  "versionCode": 149,
+  "versionName": "1.1.47",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.47/quran-app-v1.1.47.apk",
   "notes": [
-    "التطبيق بقى اسمه «نور الإسلام» في كل مكان.",
-    "أيقونة جديدة: هلال ذهبي بنجمة على خلفية كحلي."
+    "أيقونة التحديث في الشاشة الرئيسية بقت سهمين بيلفّوا في دايرة، بنفس شكل باقي الأيقونات.",
+    "الدوس عليها بيفتح نافذة التحديث برقم النسخة وزرار التحديث."
   ]
 }
