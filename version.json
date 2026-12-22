@@ -1,8 +1,9 @@
 {
-  "versionCode": 145,
-  "versionName": "1.1.43",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.43/quran-app-v1.1.43.apk",
+  "versionCode": 146,
+  "versionName": "1.1.44",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.1.44/quran-app-v1.1.44.apk",
   "notes": [
-    "سطر «إعداد: يوسف صديق» فوق الاسم جوه كارت الدعاء، بلون هادي وواضح في النهار والليل."
+    "أيقونة «الطفل» في القائمة بقى عليها شارة «جديد» وبتفضل عليها.",
+    "كارت الدعاء في صفحة البداية فيه سطر «إعداد: يوسف صديق» فوق الاسم."
   ]
 }
