@@ -1,6 +1,6 @@
 {
-  "versionCode": 215,
-  "versionName": "1.3.3",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.3.3/noor-al-islam-1.3.3.apk",
-  "notes": "إشعار الصلاة الجاية والعد التنازلي مفتوحين افتراضيًا، إشعار الأذان معلّق، وأزرار أذونات الإشعار العايم وتوفير البطارية (بالشكل الصح)."
+  "versionCode": 216,
+  "versionName": "1.3.4",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.3.4/noor-al-islam-1.3.4.apk",
+  "notes": "زرار المشاركة رجع في كل حاجة: الأحاديث والأدعية والأذكار والأسماء والتسبيح، وبيفتح شيت المشاركة بتاع أندرويد."
 }
