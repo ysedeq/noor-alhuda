@@ -1,1 +1,6 @@
-{"versionCode": 249, "versionName": "1.4.27", "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.27/quran-app-v1.4.27.apk", "notes": "شاشة التحديث الإجباري بقت فوق شاشة الأذونات وبتحجب التطبيق فعلًا."}
+{
+  "versionCode": 250,
+  "versionName": "1.4.28",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.28/noor-al-islam-1.4.28.apk",
+  "notes": "شاشة التحديث الإجباري بقت مقفولة: زر الرجوع والإسكيب مش بيقفلوها، والتطبيق اللي وراها مش بيتلمس. وصفحة الإحصائيات بتقول «بيتجهز» لحد ما الأرقام ترجع."
+}
