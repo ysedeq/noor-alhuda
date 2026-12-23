@@ -1,7 +1,7 @@
 {
-  "versionCode": 262,
-  "versionName": "1.4.40",
+  "versionCode": 264,
+  "versionName": "1.4.42",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.40/noor-al-islam-1.4.40.apk",
-  "notes": "زرار ملء الشاشة بقى أدق: 48px، حد سحب 15px، والدوسة بتشتغل كل مرة."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.42/noor-al-islam-1.4.42.apk",
+  "notes": "شاشة قبلة جديدة بحساب اتجاه حقيقي، وشاشة أذونات جوه الإعدادات، وزرار مشاركة بأيقونة."
 }
