@@ -1,7 +1,7 @@
 {
-  "versionCode": 260,
-  "versionName": "1.4.38",
+  "versionCode": 261,
+  "versionName": "1.4.39",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.38/noor-al-islam-1.4.38.apk",
-  "notes": "شيل شريط «صلِّ على محمد» وعدّاد «0 آية» من الشاشات."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.39/noor-al-islam-1.4.39.apk",
+  "notes": "زرار ملء الشاشة العايم — بيتسحب ويقعد مكانه، ودوسة تخفي التابات ودوسة ترجّعها."
 }
