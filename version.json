@@ -1,1 +1,1 @@
-{"versionCode": 231, "versionName": "1.4.9", "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.9/quran-app-v1.4.9.apk", "notes": "صفحة المصحف بشكل جديد: خطوط صفحات مجمع الملك فهد لكل صفحة، من غير إطار، ودوسة على أي آية تفتح تفسيرها."}
+{"versionCode": 232, "versionName": "1.4.10", "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.10/quran-app-v1.4.10.apk", "notes": "إصلاح اتجاه التقليب (السحب لليسار = الصفحة اللي بعدها)، ومنع ظهور النص المبعوج قبل تحميل خط الصفحة."}
