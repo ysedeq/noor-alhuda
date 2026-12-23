@@ -1,7 +1,7 @@
 {
-  "versionCode": 258,
-  "versionName": "1.4.36",
+  "versionCode": 259,
+  "versionName": "1.4.37",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.36/noor-al-islam-1.4.36.apk",
-  "notes": "إصلاح تظليل الآية: بيغطي كل كلمات الآية وبيقف عند رقم الآية."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.37/noor-al-islam-1.4.37.apk",
+  "notes": "إصلاح رسالة التحديث اللي كانت بتفضل تظهر بعد التثبيت — التطبيق بقى يعرف إصداره الصح."
 }
