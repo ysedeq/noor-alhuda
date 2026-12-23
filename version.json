@@ -1,1 +1,1 @@
-{"versionCode": 245, "versionName": "1.4.23", "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.23/quran-app-v1.4.23.apk", "notes": "المثبّت الداخلي بقى بيتحقق من حجم الملف وبصمة SHA-256 قبل التثبيت ويرفض أي ملف مش مطابق."}
+{"versionCode": 246, "versionName": "1.4.24", "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.24/quran-app-v1.4.24.apk", "notes": "شاشة الإحصائيات رجعت: أيقونة صغيرة في الإعدادات + رقم الموبايل، والأرقام من GitHub API."}
