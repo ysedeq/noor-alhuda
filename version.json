@@ -1,7 +1,7 @@
 {
-  "versionCode": 257,
-  "versionName": "1.4.35",
-  "force": true,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.35/noor-al-islam-1.4.35.apk",
-  "notes": "آية بالدوسة بتشتغل وبتتظلّل، دوسة تانية توقف، دوسة مطوّلة تفتح تفسير الميسّر، مساحة فاضية تعمل ملء الشاشة، وشريط صغير فوق التابات (وقف/تكرار/علامة/نسخ). وتوهج ذهبي خفيف على الرئيسية."
+  "versionCode": 258,
+  "versionName": "1.4.36",
+  "force": false,
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.36/noor-al-islam-1.4.36.apk",
+  "notes": "إصلاح تظليل الآية: بيغطي كل كلمات الآية وبيقف عند رقم الآية."
 }
