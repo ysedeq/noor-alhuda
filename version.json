@@ -1,7 +1,10 @@
 {
-  "versionCode": 264,
-  "versionName": "1.4.42",
+  "versionCode": 265,
+  "versionName": "1.4.43",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.42/noor-al-islam-1.4.42.apk",
-  "notes": "شاشة قبلة جديدة بحساب اتجاه حقيقي، وشاشة أذونات جوه الإعدادات، وزرار مشاركة بأيقونة."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.43/noor-al-islam-1.4.43.apk",
+  "size": 62670652,
+  "sha256": "60c5df3148316b0f52d613e0e0071ecff382771a7b15f307e142d24da2f772ab",
+  "md5": "03c0ef20bdc8c2066f1c6029143320d4",
+  "notes": "فتح التطبيق على الرئيسية، وشريط تحديث بيفتح التحديث فعلًا وبيقول السبب لو مش قادر يبدأ."
 }
