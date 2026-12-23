@@ -1,10 +1,10 @@
 {
-  "versionCode": 266,
-  "versionName": "1.4.44",
+  "versionCode": 269,
+  "versionName": "1.4.47",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.44/noor-al-islam-1.4.44.apk",
-  "size": 62670652,
-  "sha256": "b1c1d2c839773bf05cf4767b08c77e5d6cd2a171639eccc60c545a04e4fa875f",
-  "md5": "38e7d56fb45de1c13c03adac63b04ce9",
-  "notes": "قائمة الأذونات مفتوحة في الإعدادات تحت صف المشاركة، وأيقونة المشاركة 22."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.47/noor-al-islam-1.4.47.apk",
+  "size": 62679126,
+  "sha256": "e4bb24167768253e07be56f41995bbd449c48e8d3d3be530cc1ea9727554de3c",
+  "md5": "fd11ffeb601b11b19d8bdd3b327f0277",
+  "notes": "ترحيب، تنبيه أذونات، شريط تحديث شغّال، إصلاح الأحاديث، وضع الطفل للترديد، ترديد للكبار، ترتيب جديد، تعلم التجويد."
 }
