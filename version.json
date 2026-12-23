@@ -1,1 +1,1 @@
-{"versionCode": 243, "versionName": "1.4.21", "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.21/quran-app-v1.4.21.apk", "notes": "شاشة الإحصائيات بقت بتقرأ أرقام التحميلات من GitHub API مباشرة، وفحص التحديث بقى يقرأ raw قبل Pages."}
+{"versionCode": 244, "versionName": "1.4.22", "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.22/quran-app-v1.4.22.apk", "notes": "إصلاح عاجل: شيل شاشة الإحصائيات، ورجوع ترتيب فحص التحديث زي 1.4.19. البانر والقارئ بدر التركي زي ما هما."}
