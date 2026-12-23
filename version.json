@@ -1,1 +1,1 @@
-{"versionCode": 242, "versionName": "1.4.20", "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.20/quran-app-v1.4.20.apk", "notes": "بانر السورة بالبرواز والزخرفة الأصلية بقى على عرض السطر كله، القارئ بدر التركي اتضاف، وشاشة إحصائيات مخفية للمطوّر (٧ نقرات على رقم الصفحة)."}
+{"versionCode": 243, "versionName": "1.4.21", "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.21/quran-app-v1.4.21.apk", "notes": "شاشة الإحصائيات بقت بتقرأ أرقام التحميلات من GitHub API مباشرة، وفحص التحديث بقى يقرأ raw قبل Pages."}
