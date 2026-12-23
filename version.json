@@ -1,10 +1,10 @@
 {
-  "versionCode": 274,
-  "versionName": "1.4.52",
+  "versionCode": 275,
+  "versionName": "1.4.53",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.52/noor-al-islam-1.4.52.apk",
-  "size": 62683222,
-  "sha256": "a87114b277291c7993888ccb8895dac9e2763ec974471e4b5d7b64d6afbc8212",
-  "md5": "f36145c057c4e88f3295bd1eaf1c0e13",
-  "notes": "تنزيل واحد لكل نسخة من نظام أندرويد، والتحقق من البصمة، وزرار «نزّل من الرابط» في كل حالة فشل."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.53/noor-al-islam-1.4.53.apk",
+  "size": 9356484,
+  "sha256": "39b831e41a210bc50c9e94b50288460d136995dc9941b6e6fa01803ccd991fcd",
+  "md5": "4b854a21293e9186067997375bbc252e",
+  "notes": "حجم التطبيق 9.36 ميجا. خطوط المصحف تتحمّل أول مرة لكل صفحة وتفضل محفوظة، والأذان بيتحمّل عند الاختيار. شكل المصحف زي ما هو بالبكسل."
 }
