@@ -1,10 +1,10 @@
 {
-  "versionCode": 270,
-  "versionName": "1.4.48",
+  "versionCode": 273,
+  "versionName": "1.4.51",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.48/noor-al-islam-1.4.48.apk",
-  "size": 62679126,
-  "sha256": "111b2dcb4f6ab6f5bb83c82a4ed9984c2910a0011263064e194e4a73d1d5fcef",
-  "md5": "e418011a30241e1a861a69c4ef514742",
-  "notes": "مدخل للقبلة والمفضلة والقراءة المتصلة، وشريط تحديث واحد بنسبة واحدة."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.51/noor-al-islam-1.4.51.apk",
+  "size": 62683222,
+  "sha256": "f69ba72833f1695d7bba63d8ba9add4f5be17ad332fae88a553988cd3e0fa635",
+  "md5": "edd2ce8d790f304c9b3ff9233aaac6bf",
+  "notes": "تنزيل التحديث بقى من نظام أندرويد: تنزيل واحد لكل نسخة، تحقق من البصمة، وإعادة محاولة واحدة أو رابط مباشر."
 }
