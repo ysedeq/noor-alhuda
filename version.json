@@ -1,7 +1,7 @@
 {
-  "versionCode": 253,
-  "versionName": "1.4.31",
+  "versionCode": 254,
+  "versionName": "1.4.32",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.31/noor-al-islam-1.4.31.apk",
-  "notes": "إصلاح عدّاد الصلاة الجاية: مابقاش يطلع رقم بالساعات من 1970. الإشعار بيقول اسم الصلاة ووقتها والعدّاد بيبدأ من الوقت الباقي الحقيقي."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.32/noor-al-islam-1.4.32.apk",
+  "notes": "شكل إشعار الصلاة الجاية اتظبط: «الصلاة القادمة» / اسم الصلاة ووقتها / «باقي على ...» بمقاس محسوب يملا عرض الإشعار."
 }
