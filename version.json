@@ -1,7 +1,7 @@
 {
-  "versionCode": 254,
-  "versionName": "1.4.32",
+  "versionCode": 255,
+  "versionName": "1.4.33",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.32/noor-al-islam-1.4.32.apk",
-  "notes": "شكل إشعار الصلاة الجاية اتظبط: «الصلاة القادمة» / اسم الصلاة ووقتها / «باقي على ...» بمقاس محسوب يملا عرض الإشعار."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.33/noor-al-islam-1.4.33.apk",
+  "notes": "شريط «صلِّ على محمد» فوق التابات، آية كل ربع ساعة بزر «قرأتها» وعدّاد، زرار «شارك البرنامج» في الإعدادات، وإصلاح ترتيب رقم الإصدار في زرار التحديث."
 }
