@@ -1,7 +1,7 @@
 {
-  "versionCode": 251,
-  "versionName": "1.4.29",
+  "versionCode": 252,
+  "versionName": "1.4.30",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.29/noor-al-islam-1.4.29.apk",
-  "notes": "التحديث بقى اختياري: كارت فيه «حدّث دلوقتي» و«بعدين». لو دست «بعدين» مابيرجعش يزعّجك غير لما ينزل إصدار أحدث."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.30/noor-al-islam-1.4.30.apk",
+  "notes": "قناة تنبيهات: أي رسالة جديدة في notices.json بتظهر بوب أب جوه التطبيق، وشريط صغير فوق التابات، وإشعار على الموبايل حتى لو التطبيق مقفول."
 }
