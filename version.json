@@ -1,6 +1,7 @@
 {
-  "versionCode": 250,
-  "versionName": "1.4.28",
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.28/noor-al-islam-1.4.28.apk",
-  "notes": "شاشة التحديث الإجباري بقت مقفولة: زر الرجوع والإسكيب مش بيقفلوها، والتطبيق اللي وراها مش بيتلمس. وصفحة الإحصائيات بتقول «بيتجهز» لحد ما الأرقام ترجع."
+  "versionCode": 251,
+  "versionName": "1.4.29",
+  "force": false,
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.29/noor-al-islam-1.4.29.apk",
+  "notes": "التحديث بقى اختياري: كارت فيه «حدّث دلوقتي» و«بعدين». لو دست «بعدين» مابيرجعش يزعّجك غير لما ينزل إصدار أحدث."
 }
