@@ -1,10 +1,10 @@
 {
-  "versionCode": 266,
-  "versionName": "1.4.44",
+  "versionCode": 268,
+  "versionName": "1.4.46",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.44/noor-al-islam-1.4.44.apk",
-  "size": 62670652,
-  "sha256": "b1c1d2c839773bf05cf4767b08c77e5d6cd2a171639eccc60c545a04e4fa875f",
-  "md5": "38e7d56fb45de1c13c03adac63b04ce9",
-  "notes": "قائمة الأذونات بقت مفتوحة كلها في الإعدادات تحت صف «شارك البرنامج»، وأيقونة المشاركة بقت 22."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.46/noor-al-islam-1.4.46.apk",
+  "size": 62679126,
+  "sha256": "4bd024edcfaf8684fe0943e90767f05fa99221499c44c26cd5337511d529e383",
+  "md5": "ffb15e1648fb0d8b6489fa4c44ff0c16",
+  "notes": "شاشة ترحيب، تنبيه الأذونات الناقصة، شريط تحديث بيشتغل فعلًا، وإصلاح الأحاديث."
 }
