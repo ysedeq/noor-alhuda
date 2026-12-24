@@ -1,10 +1,10 @@
 {
-  "versionCode": 282,
-  "versionName": "1.4.60",
-  "force": true,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.60/noor-al-islam-1.4.60.apk",
-  "size": 13601486,
-  "sha256": "fc90a9e8350be48d1e91ae315d999c4ca6b538db4f719ed5e5b71fc3ed310883",
-  "md5": "461ed700badd63ce60574f8f7593ca3c",
-  "notes": "ثلاث جلود جديدة نهاري وليلي، وبطاقة الصلاة، وكارت يومك، وشريط مشغّل ثابت، ومفضلة سريعة، والتسميع للأطفال والكبار. مراجعة لغوية بالفصحى."
+  "versionCode": 333,
+  "versionName": "1.5.0",
+  "force": false,
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.0/quran-app-v1.5.0.apk",
+  "size": 13876884,
+  "sha256": "ea691979f8f63dbc537447a8ed9e22bbbe4dac8fa7e389a4a1cd07c4f438ca19",
+  "md5": "dfdf463ed00858d445a696f7a8cff9df",
+  "notes": "صفحة المصحف الجديدة، وقسم أذكار كامل، وقايمة التفسير والاستماع بالضغط المطوّل على الآية، وفهرس جديد لكل السور، ووضع الطفل."
 }
