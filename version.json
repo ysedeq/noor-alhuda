@@ -1,10 +1,10 @@
 {
-  "versionCode": 277,
-  "versionName": "1.4.55",
+  "versionCode": 278,
+  "versionName": "1.4.56",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.55/noor-al-islam-1.4.55.apk",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.56/noor-al-islam-1.4.56.apk",
   "size": 13686658,
-  "sha256": "ce2ce10323b4e8b7f747e25c94e4b4977fe3c335c7adaedc66cec80090585f41",
-  "md5": "e34a30aab9f46062569f8d71baee16a7",
+  "sha256": "3617f9f877ef69c02228cdba780ed9014375298914b393b4499d4ae5c91af01b",
+  "md5": "7f7120af8baaf2376a652fae3d96036e",
   "notes": "الوضع الليلي ثابت في كل الشاشات وبعد إعادة الفتح، والنوافذ بتاخد نفس الثيم. صوت التذكير كامل. شاشة الأذونات بتطلب الإذن نفسه وبتفتح صفحة الإذن بالذات. أصوات الأذان رجعت جوه التطبيق."
 }
