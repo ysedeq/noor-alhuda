@@ -1,10 +1,10 @@
 {
-  "versionCode": 280,
-  "versionName": "1.4.58",
+  "versionCode": 281,
+  "versionName": "1.4.59",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.58/noor-al-islam-1.4.58.apk",
-  "size": 13273033,
-  "sha256": "a7c2be0e56fbb57cea7c7e918dd24e8d02795f49112a510801f021806150e1b6",
-  "md5": "114e71ce8b0fce5c314637cc336227cd",
-  "notes": "الشاشات الفاضية اتصلحت: كل الأيقونات والإعدادات بتفتح. فحص التحديث بيشتغل أول ما التطبيق يفتح. صوت التذكير «صل على محمد» بقناة إشعارات جديدة."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.59/noor-al-islam-1.4.59.apk",
+  "size": 13273099,
+  "sha256": "803e27640c595fede0fefa201e1cb9ef702290aa8bc052b79b9815e291fd502c",
+  "md5": "e05b8c4479b3d573ebe3d95190b0e45d",
+  "notes": "الوضع الليلي اتصلح في كل المسارات. زرار عايم واحد للفهرس بدل القديم. فحص التحديث بيشتغل أول ما التطبيق يفتح."
 }
