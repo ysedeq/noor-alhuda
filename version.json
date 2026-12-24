@@ -1,10 +1,10 @@
 {
-  "versionCode": 333,
-  "versionName": "1.5.0",
+  "versionCode": 338,
+  "versionName": "1.5.5",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.0/quran-app-v1.5.0.apk",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.5/quran-app-v1.5.5.apk",
   "size": 13876884,
-  "sha256": "ea691979f8f63dbc537447a8ed9e22bbbe4dac8fa7e389a4a1cd07c4f438ca19",
-  "md5": "dfdf463ed00858d445a696f7a8cff9df",
-  "notes": "صفحة المصحف الجديدة، وقسم أذكار كامل، وقايمة التفسير والاستماع بالضغط المطوّل على الآية، وفهرس جديد لكل السور، ووضع الطفل."
+  "sha256": "9dd04a5ac69cfc384b378c128c153625e5004873867b49b3f699bc897d94528f",
+  "md5": "642e7a3cd16e62ab6edf0a61f654281b",
+  "notes": "إصلاح تنزيل المصحف: الواي فاي بقى مظبوط، شريط تقدّم، وإكمال التنزيل من مكانه."
 }
