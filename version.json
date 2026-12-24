@@ -1,10 +1,10 @@
 {
-  "versionCode": 275,
-  "versionName": "1.4.53",
+  "versionCode": 277,
+  "versionName": "1.4.55",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.53/noor-al-islam-1.4.53.apk",
-  "size": 9356484,
-  "sha256": "39b831e41a210bc50c9e94b50288460d136995dc9941b6e6fa01803ccd991fcd",
-  "md5": "4b854a21293e9186067997375bbc252e",
-  "notes": "حجم التطبيق 9.36 ميجا. خطوط المصحف تتحمّل أول مرة لكل صفحة وتفضل محفوظة، والأذان بيتحمّل عند الاختيار. شكل المصحف زي ما هو بالبكسل."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.55/noor-al-islam-1.4.55.apk",
+  "size": 13686658,
+  "sha256": "ce2ce10323b4e8b7f747e25c94e4b4977fe3c335c7adaedc66cec80090585f41",
+  "md5": "e34a30aab9f46062569f8d71baee16a7",
+  "notes": "الوضع الليلي ثابت في كل الشاشات وبعد إعادة الفتح، والنوافذ بتاخد نفس الثيم. صوت التذكير كامل. شاشة الأذونات بتطلب الإذن نفسه وبتفتح صفحة الإذن بالذات. أصوات الأذان رجعت جوه التطبيق."
 }
