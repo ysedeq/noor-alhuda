@@ -1,10 +1,10 @@
 {
-  "versionCode": 338,
-  "versionName": "1.5.5",
+  "versionCode": 340,
+  "versionName": "1.5.7",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.5/quran-app-v1.5.5.apk",
-  "size": 13876884,
-  "sha256": "9dd04a5ac69cfc384b378c128c153625e5004873867b49b3f699bc897d94528f",
-  "md5": "642e7a3cd16e62ab6edf0a61f654281b",
-  "notes": "إصلاح تنزيل المصحف: الواي فاي بقى مظبوط، شريط تقدّم، وإكمال التنزيل من مكانه."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.7/quran-app-v1.5.7.apk",
+  "size": 13880980,
+  "sha256": "6fdd773b5df2f859d2d83d5b1bd5213113def32b10e1975ea2755da023ea603a",
+  "md5": "079c7c68a147b6900305c1e508ac2ced",
+  "notes": "التسميع الجديد: تقييم بعد كل آية، مراجعة، نطاق، إخفاء، ورد يومي، وإعدادات صوت."
 }
