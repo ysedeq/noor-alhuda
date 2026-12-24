@@ -1,10 +1,10 @@
 {
-  "versionCode": 278,
-  "versionName": "1.4.56",
+  "versionCode": 279,
+  "versionName": "1.4.57",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.56/noor-al-islam-1.4.56.apk",
-  "size": 13686658,
-  "sha256": "3617f9f877ef69c02228cdba780ed9014375298914b393b4499d4ae5c91af01b",
-  "md5": "7f7120af8baaf2376a652fae3d96036e",
-  "notes": "الرئيسية بقت واحدة: التطبيق بيفتح على «القائمة الرئيسية»، والصفحة التانية اتشالت. تنبيه الأذونات بقى شريط رفيع في الإعدادات بس. إصلاح قطع صوت التذكير بقناة إشعارات جديدة ومسح القديمة. الوضع الليلي ثابت في كل الشاشات وبعد إعادة الفتح."
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.4.57/noor-al-islam-1.4.57.apk",
+  "size": 13272962,
+  "sha256": "f25d581d30df2ae5e00c2bb9187af75ef443709c2b940ebd11451f7269f150fb",
+  "md5": "3ed6111ef750f0e57caa2068bea79023",
+  "notes": "صوت التذكير «صل على محمد» بقناة إشعارات جديدة. الرئيسية واحدة (القائمة الرئيسية)، وتنبيه الأذونات شريط رفيع في الإعدادات."
 }
