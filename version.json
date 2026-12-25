@@ -1,10 +1,12 @@
 {
-  "versionCode": 342,
-  "versionName": "1.5.9",
+  "versionCode": 347,
+  "versionName": "1.5.10",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.9/noor-al-islam-1.5.9.apk",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.10/noor-al-islam-1.5.10.apk",
   "size": 13901945,
-  "sha256": "0a5e367885797096244525632b47341fd691ec4787aadcb16d27f67e3e361cc5",
-  "md5": "f1f78bb52c187acc5f2e675bbc2edc14",
-  "notes": "القائمة الرئيسية سطر واحد، زرار الوضع الليلي في هيدر الرئيسية، إطار واضح حوالين كل بلوك نص في كل الشاشات، تباين النصوص 4.5:1 أو أعلى، وشاشة التحديث الإجباري من غير أي لينك خارجي."
+  "sha256": "4b0160c354b6969be0cbfe1428ace4210ccc4ae38562900df8869887c2c646d8",
+  "md5": "370d6933459395aabc0e607b1c12f787",
+  "notes": "إصلاح تنزيل التحديث من جوه التطبيق، شاشة التحديث مابقتش تقفل التطبيق، زرار الوضع الليلي اتزحزح عن العنوان، وتثبيت ألوان زراير التحديث وشيب المدينة.",
+  "apkSize": 13901945,
+  "apkSha": "4b0160c354b6969be0cbfe1428ace4210ccc4ae38562900df8869887c2c646d8"
 }
