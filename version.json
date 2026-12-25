@@ -1,7 +1,7 @@
 {
   "versionCode": 351,
   "versionName": "1.5.14",
-  "force": true,
+  "force": false,
   "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.14/noor-al-islam-1.5.14.apk",
   "size": 13906107,
   "sha256": "80cbe6ccf2bcd6fcb202aa5d18c2c518ee204e6b641be019d698c866b8df2c69",
