@@ -1,12 +1,12 @@
 {
-  "versionCode": 349,
-  "versionName": "1.5.12",
+  "versionCode": 350,
+  "versionName": "1.5.13",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.12/noor-al-islam-1.5.12.apk",
-  "size": 13901945,
-  "sha256": "581cc9707377b6351b5e0cc438b56e898f1a2be56f8f24961be212ae7b5603c7",
-  "md5": "0dbb469448e2bbb2af0dd8c60c4fda75",
-  "notes": "زرار «حمّله من الرابط» بيظهر بعد فشل التنزيل بس، وشيل زرار «انسخ الرابط».",
-  "apkSize": 13901945,
-  "apkSha": "581cc9707377b6351b5e0cc438b56e898f1a2be56f8f24961be212ae7b5603c7"
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.13/noor-al-islam-1.5.13.apk",
+  "size": 13906107,
+  "sha256": "fc6e46630cde9c5789623e4dd902c1fa3a50661abc69e66fbfbebe8f520a57a3",
+  "md5": "a7abcd0596e13ed27ff9d6d9db29e45e",
+  "notes": "رقم الإصدار ظاهر تحت في كل الصفحات، وزرار «حمّله من الرابط» ظاهر من الأول في حوار التحديث.",
+  "apkSize": 13906107,
+  "apkSha": "fc6e46630cde9c5789623e4dd902c1fa3a50661abc69e66fbfbebe8f520a57a3"
 }
