@@ -1,10 +1,11 @@
 {
-  "versionCode": 340,
+  "versionCode": 342,
   "versionName": "1.5.7",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.7/quran-app-v1.5.7.apk",
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.8/noor-alhuda-1.5.8.apk",
   "size": 13880980,
-  "sha256": "6fdd773b5df2f859d2d83d5b1bd5213113def32b10e1975ea2755da023ea603a",
+  "sha256": "c719c74c37579f6d46ea02a0f4e24e2a7fbfb600b6591895b633d770af32c0f1",
   "md5": "079c7c68a147b6900305c1e508ac2ced",
-  "notes": "التسميع الجديد: تقييم بعد كل آية، مراجعة، نطاق، إخفاء، ورد يومي، وإعدادات صوت."
+  "notes": "التسميع الجديد: تقييم بعد كل آية، مراجعة، نطاق، إخفاء، ورد يومي، وإعدادات صوت.",
+  "version": "1.5.8"
 }
