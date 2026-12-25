@@ -1,12 +1,12 @@
 {
-  "versionCode": 353,
-  "versionName": "1.5.16",
+  "versionCode": 357,
+  "versionName": "1.5.17",
   "force": false,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.16/noor-al-islam-1.5.16.apk",
-  "size": 13906107,
-  "sha256": "1604231c973cc5454060992a0baf6141aca84f318d85a3958cd038b359f945db",
-  "md5": "05a2c0ac9d4b00bbb16198fa339392bd",
-  "notes": "سطر الشرح تحت عنوان الرئيسية بقى بالنص الجديد.",
-  "apkSize": 13906107,
-  "apkSha": "1604231c973cc5454060992a0baf6141aca84f318d85a3958cd038b359f945db"
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.17/noor-al-islam-1.5.17.apk",
+  "size": 13910271,
+  "sha256": "3add0aedb8d1f269c516ebe9a0bc639898afca902d073ea33deb02c58ec63998",
+  "md5": "dac33f2f0ecf3be1df19fdeda89eec04",
+  "notes": "إصلاح الرجوع: مفيش صفحة فاضية من أي شاشة، والرجوع بيرجّع المحتوى، وأي مسار مش معروف بيروح الرئيسية.",
+  "apkSize": 13910271,
+  "apkSha": "3add0aedb8d1f269c516ebe9a0bc639898afca902d073ea33deb02c58ec63998"
 }
