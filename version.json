@@ -1,12 +1,12 @@
 {
-  "versionCode": 358,
-  "versionName": "1.5.18",
-  "force": true,
-  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.18/noor-al-islam-1.5.18.apk",
-  "size": 13910271,
-  "sha256": "86f7718290e7e8ea454fbafe80de8492cfdddfa26e52d15698198a773a4d3c39",
-  "md5": "f163e7d5b9aa14fea84d94a2fa9ae890",
-  "notes": "إصلاح جذري للشاشة الفاضية: شبكة أمان بترسم الرئيسية تلقائي، والرجوع مابيخرجش من التطبيق لصفحة فاضية.",
-  "apkSize": 13910271,
-  "apkSha": "86f7718290e7e8ea454fbafe80de8492cfdddfa26e52d15698198a773a4d3c39"
+  "versionCode": 407,
+  "versionName": "1.5.67",
+  "force": false,
+  "apkUrl": "https://github.com/ysedeq/noor-alhuda/releases/download/v1.5.67-beta/noor-al-islam-1.5.67-beta.apk",
+  "size": 14073139,
+  "sha256": "1e9b307068c375eab4a698d4db50645a0aeda086258c0a000772f51d2dc28cda",
+  "md5": "cbc68dad2a9c0cec08261ce414317578",
+  "notes": "نسخة شاملة: مشغّل صوت واحد موحّد، إصلاح تقطيع الاستماع، إصلاح التحديث اللي مش بينزل، طريقة حساب المواقيت حسب الدولة، تباين في الوضعين، أرقام غربية، ورد النهاردة وخطة الختمة، رمضان، الحفظ، ووضع الطفل.",
+  "apkSize": 14073139,
+  "apkSha": "1e9b307068c375eab4a698d4db50645a0aeda086258c0a000772f51d2dc28cda"
 }
